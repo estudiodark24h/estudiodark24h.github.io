@@ -267,7 +267,7 @@ footer{padding:40px 0 120px;font-size:15px;color:var(--mut)}
 <div class="vsl"><vturb-smartplayer id="vid-6b30371941d107d2441caa49" style="display:block;margin:0 auto;width:100%"><div class="vturb-player-placeholder" style="position:relative;width:100%;padding:56.25% 0 0;z-index:0;background-color:black"></div></vturb-smartplayer><script>var s=document.createElement("script");s.src="https://scripts.converteai.net/5fe369eb-d6a6-4207-ae8d-051522ba7628/players/6b30371941d107d2441caa49/v4/player.js",s.async=!0;s.onerror=function(){mostrar()};document.head.appendChild(s);
 /* A oferta aparece quando a aula fala o preço (3:33). Se o player não carregar, aparece sozinha. */
 function mostrar(){document.querySelectorAll(".esconder").forEach(function(e){e.style.display="block"})}
-(function(){var p=document.querySelector("vturb-smartplayer"),ok=false;p.addEventListener("player:ready",function(){ok=true;p.displayHiddenElements(213,[".esconder"],{persist:true})});setTimeout(function(){if(!ok)mostrar()},25000)})();</script></div>
+(function(){var p=document.querySelector("vturb-smartplayer"),ok=false;p.addEventListener("player:ready",function(){ok=true;p.displayHiddenElements(213,[".esconder"],{persist:true})});var n=0,r=setInterval(function(){if(ok)return clearInterval(r);if(document.visibilityState=="visible"&&++n>=25){clearInterval(r);mostrar()}},1000)})();</script></div>
 <div class="esconder"><a class="btn" data-raio data-b="topo" href="https://pay.kiwify.com.br/AocgIN1">Quero montar meu canal</a></div>
 </div></div></header>
 
